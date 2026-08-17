@@ -1,0 +1,24 @@
+name: vehicle-360-edit
+
+services:
+  vehicle-360-edit:
+    image: ${REGISTRY_IMAGE}:${IMAGE_TAG}
+    restart: unless-stopped
+
+    networks:
+      - proxy
+
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: "proxy"
+
+      traefik.http.routers.vehicle-360-edit.rule: "Host(`${DOMAIN_NAME}`)"
+      traefik.http.routers.vehicle-360-edit.entrypoints: "websecure"
+      traefik.http.routers.vehicle-360-edit.tls: "true"
+      traefik.http.routers.vehicle-360-edit.tls.certresolver: "letsencrypt"
+
+      traefik.http.services.vehicle-360-edit.loadbalancer.server.port: "80"
+
+networks:
+  proxy:
+    external: true
