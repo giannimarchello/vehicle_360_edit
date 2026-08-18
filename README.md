@@ -1,6 +1,6 @@
 # Vehicle 360 - Editeur
 
-Editeur pour la visite interactive de vehicule en 360 degres : upload et reordonnancement des images (vue exterieure sequentielle et panorama interieur), placement de hotspots par double-clic, et previsualisation en temps reel via le meme viewer que [vehicle_360_view](../vehicle_360_view).
+Editeur pour la visite interactive de vehicule en 360 degres : upload et reordonnancement des images (vue exterieure sequentielle et panorama interieur), placement de hotspots par double-clic, et previsualisation en temps reel
 
 ## Table des matieres
 
@@ -228,7 +228,7 @@ Les constantes centralisees dans `src/constants.ts` permettent d'ajuster le comp
 
 ## Qualite et CI
 
-Un workflow GitHub Actions (`.github/workflows/ci.yml`) execute lint, typecheck, tests et build sur chaque push et pull request vers `main`.
+Un workflow GitHub Actions (`.github/workflows/deploy.yml`) execute lint, typecheck, tests et build sur chaque push et pull request vers `main`.
 
 Requis : Node 20 (voir `.nvmrc`).
 
